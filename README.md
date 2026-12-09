@@ -10,9 +10,9 @@ Test permissions using AWS CLI on a local machine
 Verify that each user can only access their designated services
 
 ## Technologies Used
-AWS IAM
-AWS CLI
-AWS Management Console
+AWS IAM|
+AWS CLI|
+AWS Management Console|
 eu-north-1 Region
 
 ## Users Created
